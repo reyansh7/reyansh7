@@ -1,0 +1,4 @@
+<svg width="1200" height="64" viewBox="0 0 1200 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="02 Featured Projects">
+<style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect width="1200" height="64" rx="10" fill="#0D0D0D"/><path d="M0 10a10 10 0 0 1 10-10h92L78 64H10a10 10 0 0 1-10-10z" fill="#B91C1C"/><path d="M112 0h14L102 64H88z" fill="#7F1D1D"/><text x="44" y="42" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" fill="#FFFFFF" font-weight="800" text-anchor="middle">02</text><text x="146" y="42" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" fill="#FFFFFF" font-weight="700" letter-spacing="5">FEATURED PROJECTS</text><path d="M900 32H1150" stroke="#7F1D1D" stroke-width="2"/><rect x="1150" y="26" width="12" height="12" fill="#EF4444"/><rect x="0.75" y="0.75" width="1198.5" height="62.5" rx="10" stroke="#3A1414" stroke-width="1.5"/>
+</svg>
