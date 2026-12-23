@@ -126,64 +126,66 @@ I enjoy building systems where AI doesn't just generate an answer - it can reaso
 
 <h4>Languages</h4>
 <p>
-<img src="https://img.shields.io/badge/Go-B91C1C?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-<img src="https://img.shields.io/badge/Python-B91C1C?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/C%2B%2B-B91C1C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/Java-B91C1C?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/JavaScript-B91C1C?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-B91C1C?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/GO-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/RUST-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
 </p>
 
-<h4>AI / ML and Data Science</h4>
+<h4>AI / ML &amp; Data Science</h4>
 <p>
-<img src="https://img.shields.io/badge/PyTorch-111111?style=for-the-badge&logo=pytorch&logoColor=EF4444" alt="PyTorch" />
-<img src="https://img.shields.io/badge/YOLO-111111?style=for-the-badge&logo=ultralytics&logoColor=EF4444" alt="YOLO" />
-<img src="https://img.shields.io/badge/Computer%20Vision-111111?style=for-the-badge&logo=opencv&logoColor=EF4444" alt="Computer Vision" />
-<img src="https://img.shields.io/badge/Scikit--Learn-111111?style=for-the-badge&logo=scikitlearn&logoColor=EF4444" alt="Scikit-Learn" />
-<img src="https://img.shields.io/badge/Pandas-111111?style=for-the-badge&logo=pandas&logoColor=EF4444" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-111111?style=for-the-badge&logo=numpy&logoColor=EF4444" alt="NumPy" />
-<img src="https://img.shields.io/badge/LLMs-111111?style=for-the-badge" alt="LLMs" />
-<img src="https://img.shields.io/badge/RAG-111111?style=for-the-badge" alt="RAG" />
-<img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=EF4444" alt="Ollama" />
-<img src="https://img.shields.io/badge/Prompt%20Engineering-111111?style=for-the-badge" alt="Prompt Engineering" />
-<img src="https://img.shields.io/badge/Roboflow-111111?style=for-the-badge&logo=roboflow&logoColor=EF4444" alt="Roboflow" />
-<img src="https://img.shields.io/badge/Hugging%20Face-111111?style=for-the-badge&logo=huggingface&logoColor=EF4444" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/YOLO-111111?style=for-the-badge&logo=ultralytics&logoColor=white" alt="YOLO" />
+<img src="https://img.shields.io/badge/COMPUTER%20VISION-B91C1C?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision" />
+<img src="https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit Learn" />
+<img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/LLMs-111111?style=for-the-badge&logo=openai&logoColor=white" alt="LLMs" />
+<img src="https://img.shields.io/badge/RAG-B91C1C?style=for-the-badge&logo=databricks&logoColor=white" alt="RAG" />
+<img src="https://img.shields.io/badge/OLLAMA-LOCAL%20AI-B91C1C?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+<img src="https://img.shields.io/badge/PROMPT%20ENGINEERING-7C3AED?style=for-the-badge&logo=openai&logoColor=white" alt="Prompt Engineering" />
+<img src="https://img.shields.io/badge/ROBOFLOW-6706CE?style=for-the-badge&logo=roboflow&logoColor=white" alt="Roboflow" />
+<img src="https://img.shields.io/badge/HUGGING%20FACE-FFD21E?style=for-the-badge&logo=huggingface&logoColor=111111" alt="Hugging Face" />
 </p>
 
-<h4>Web and Backend</h4>
+<h4>Web &amp; Backend</h4>
 <p>
-<img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=EF4444" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=EF4444" alt="Next.js" />
-<img src="https://img.shields.io/badge/Vite-111111?style=for-the-badge&logo=vite&logoColor=EF4444" alt="Vite" />
-<img src="https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&logo=fastapi&logoColor=EF4444" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Flask-111111?style=for-the-badge&logo=flask&logoColor=EF4444" alt="Flask" />
-<img src="https://img.shields.io/badge/REST%20APIs-111111?style=for-the-badge" alt="REST APIs" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-111111?style=for-the-badge&logo=tailwindcss&logoColor=EF4444" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Three.js-111111?style=for-the-badge&logo=threedotjs&logoColor=EF4444" alt="Three.js" />
-<img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=EF4444" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express.js-111111?style=for-the-badge&logo=express&logoColor=EF4444" alt="Express.js" />
+<img src="https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/NEXT.JS-111111?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/FLASK-111111?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+<img src="https://img.shields.io/badge/REST%20APIs-B91C1C?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
+<img src="https://img.shields.io/badge/TAILWIND%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/THREE.JS-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+<img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/EXPRESS.JS-111111?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
 </p>
 
 <h4>Databases</h4>
 <p>
-<img src="https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=EF4444" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=EF4444" alt="MySQL" />
-<img src="https://img.shields.io/badge/SQLite-111111?style=for-the-badge&logo=sqlite&logoColor=EF4444" alt="SQLite" />
-<img src="https://img.shields.io/badge/Qdrant-111111?style=for-the-badge&logo=qdrant&logoColor=EF4444" alt="Qdrant" />
-<img src="https://img.shields.io/badge/ChromaDB-111111?style=for-the-badge" alt="ChromaDB" />
-<img src="https://img.shields.io/badge/Redis-111111?style=for-the-badge&logo=redis&logoColor=EF4444" alt="Redis" />
-<img src="https://img.shields.io/badge/MongoDB-111111?style=for-the-badge&logo=mongodb&logoColor=EF4444" alt="MongoDB" />
+<img src="https://img.shields.io/badge/POSTGRESQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/SQLITE-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+<img src="https://img.shields.io/badge/QDRANT-B91C1C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
+<img src="https://img.shields.io/badge/CHROMADB-111111?style=for-the-badge&logo=chromadb&logoColor=white" alt="ChromaDB" />
+<img src="https://img.shields.io/badge/REDIS-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+<img src="https://img.shields.io/badge/MONGODB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
 </p>
 
-<h4>DevOps, Cloud and Tools</h4>
+<h4>DevOps, Cloud &amp; Tools</h4>
 <p>
-<img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=EF4444" alt="Git" />
-<img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=EF4444" alt="Linux" />
-<img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=EF4444" alt="Docker" />
-<img src="https://img.shields.io/badge/Kubernetes-111111?style=for-the-badge&logo=kubernetes&logoColor=EF4444" alt="Kubernetes" />
-<img src="https://img.shields.io/badge/Playwright-111111?style=for-the-badge" alt="Playwright" />
-<img src="https://img.shields.io/badge/Vercel-111111?style=for-the-badge&logo=vercel&logoColor=EF4444" alt="Vercel" />
-<img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-111111?style=for-the-badge&logo=leetcode&logoColor=EF4444" alt="Data Structures &amp; Algorithms" />
+<img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/LINUX-111111?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+<img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/KUBERNETES-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/PLAYWRIGHT-111111?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+<img src="https://img.shields.io/badge/VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+<img src="https://img.shields.io/badge/DATA%20STRUCTURES%20%26%20ALGORITHMS-B91C1C?style=for-the-badge&logo=leetcode&logoColor=white" alt="Data Structures" />
+<img src="https://img.shields.io/badge/TERRAFORM-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
 </p>
 
 </div>
